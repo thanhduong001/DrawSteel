@@ -1,0 +1,10 @@
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\obj\Debug\CharacterGUI.csproj.AssemblyReference.cache
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\obj\Debug\CharacterGUI.Form1.resources
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\obj\Debug\CharacterGUI.csproj.GenerateResource.cache
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\bin\Debug\CharacterGUI.exe.config
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\bin\Debug\CharacterGUI.exe
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\bin\Debug\CharacterGUI.pdb
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\obj\Debug\CharacterGUI.Properties.Resources.resources
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\obj\Debug\CharacterGUI.csproj.CoreCompileInputs.cache
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\obj\Debug\CharacterGUI.exe
+C:\Users\thanh\OneDrive\Draw Steel\CharacterGUI\CharacterGUI\obj\Debug\CharacterGUI.pdb

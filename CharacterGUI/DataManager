@@ -1,0 +1,35 @@
+public class StrManager
+{
+    private List<string> historyStack;
+    private int histPos;
+
+    StrManager() // Constructor
+    {
+        histPos = -1;
+    }
+    
+    // --------------
+    public void Update(string pIn)
+    {
+        histPos += 1;
+        historyStack[histPos] = pIn;
+    }
+    public void Undo()
+    {
+        if (histPos > 0)
+        {
+            histPos -= 1;
+        }
+    }
+    public void Redo()
+    {
+        if (histPos > historyStack.Count())
+        {
+            histPos += 1;
+        }
+    }
+    public Val()
+    {
+        return historyStack[histPos];
+    }
+}

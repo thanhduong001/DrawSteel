@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{44D1E824-01CA-42A2-BD86-32873FA423A6}|CharacterGUI\\CharacterGUI.csproj|C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\charactergui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D1E824-01CA-42A2-BD86-32873FA423A6}|CharacterGUI\\CharacterGUI.csproj|solutionrelative:charactergui\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D1E824-01CA-42A2-BD86-32873FA423A6}|CharacterGUI\\CharacterGUI.csproj|c:\\users\\thanh\\onedrive\\draw steel\\charactergui\\charactergui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{44D1E824-01CA-42A2-BD86-32873FA423A6}|CharacterGUI\\CharacterGUI.csproj|solutionrelative:charactergui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{44D1E824-01CA-42A2-BD86-32873FA423A6}|CharacterGUI\\CharacterGUI.csproj|C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\charactergui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{44D1E824-01CA-42A2-BD86-32873FA423A6}|CharacterGUI\\CharacterGUI.csproj|solutionrelative:charactergui\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\CharacterGUI\\Form1.cs",
+              "RelativeDocumentMoniker": "CharacterGUI\\Form1.cs",
+              "ToolTip": "C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\CharacterGUI\\Form1.cs [Design]",
+              "RelativeToolTip": "CharacterGUI\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T14:24:36.1Z",
+              "IsPinned": true,
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\CharacterGUI\\Form1.cs",
+              "RelativeDocumentMoniker": "CharacterGUI\\Form1.cs",
+              "ToolTip": "C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\CharacterGUI\\Form1.cs",
+              "RelativeToolTip": "CharacterGUI\\Form1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAGUAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-19T16:15:24.66Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\CharacterGUI\\Program.cs",
+              "RelativeDocumentMoniker": "CharacterGUI\\Program.cs",
+              "ToolTip": "C:\\Users\\thanh\\OneDrive\\Draw Steel\\CharacterGUI\\CharacterGUI\\Program.cs",
+              "RelativeToolTip": "CharacterGUI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-30T19:43:39.648Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
