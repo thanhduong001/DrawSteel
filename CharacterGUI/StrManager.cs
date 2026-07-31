@@ -1,3 +1,5 @@
+using System.Runtime.InteropServices;
+
 public class StrManager
 {
     private List<string> historyStack;
@@ -5,8 +7,8 @@ public class StrManager
 
     StrManager() // Constructor
     {
-        histPos = -1;
         historyStack = new List<string> {};
+        histPos = -1;
     }
     
     // --------------
@@ -14,9 +16,10 @@ public class StrManager
     {
         histPos += 1;
         historyStack.Insert(histPos, pIn);
-        if ( histPos < historyStack.Count())
+
+        if ( histPos+1 < historyStack.Count() )
         {
-            historyStack.RemoveRange(histPos, historyStack.Count())
+            historyStack.RemoveRange( histPos+1, historyStack.Count() );
         }
     }
     public void Undo()
@@ -27,7 +30,7 @@ public class StrManager
         }
         else
         {
-            Console.WriteLine("End of history");
+            Console.WriteLine( "End of history") ;
         }
     }
     public void Redo()
@@ -53,7 +56,7 @@ public class StrManager
         }
         else
         {
-            Console.WriteLine("History sync issue");
+            Console.WriteLine(" History sync issue" );
             return "";
         }
     }
@@ -62,7 +65,14 @@ public class StrManager
     public static void Main()
     {
         var aa = new StrManager();
-        aa.Update("frog");
-        aa.Val(true);
+        aa.Update( "frog" );
+        var bb = aa.Val(true);
+        aa.Update( "baby" );
+        aa.Update( "jay" );
+        bb = aa.Val(true);
+        aa.Undo();
+        bb = aa.Val(true);
+        aa.Redo();
+        bb = aa.Val(true);
     }
 }
