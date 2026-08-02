@@ -1,18 +1,18 @@
 using System.Runtime.InteropServices;
 
-public class StrManager
+public class ListManager
 {
-    private List<string> historyStack;
+    private List<List<string>> historyStack;
     private int histPos;
 
-    StrManager() // Constructor
+    ListManager() // Constructor
     {
-        historyStack = new List<string> {};
+        historyStack = new List<List<string>> {};
         histPos = -1;
     }
     
     // --------------
-    public void Update(string pIn)
+    public void Update(List<string> pIn)
     {
         histPos += 1;
         historyStack.Insert(histPos, pIn);
@@ -44,31 +44,31 @@ public class StrManager
             Console.WriteLine("End of history");
         }
     }
-    public string Val(bool pConOut=false)
+    public List<string> Val(bool pConOut=false)
     {
         if ( (-1 < histPos) & (histPos <= historyStack.Count()) )
         {
             if ( pConOut )
             {
-                Console.WriteLine(historyStack[histPos]);
+                Console.WriteLine(string.Join("\t", historyStack[histPos]));
             }
             return historyStack[histPos];
         }
         else
         {
             Console.WriteLine(" History sync issue" );
-            return "";
+            return new List<string> {};
         }
     }
 
     // --------------
     public static void Main()
     {
-        var aa = new StrManager();
-        aa.Update( "frog" );
+        var aa = new ListManager();
+        aa.Update( new List<string> {"frog","blue"} );
         var bb = aa.Val(true);
-        aa.Update( "baby" );
-        aa.Update( "jay" );
+        aa.Update( new List<string> {"frog","blue","crumpet"});
+        aa.Update( new List<string> {"jay"} );
         bb = aa.Val(true);
         aa.Undo();
         bb = aa.Val(true);
