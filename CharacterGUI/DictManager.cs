@@ -1,5 +1,6 @@
 using System.Runtime.InteropServices;
 
+namespace DictManager;
 public class DictManager
 {
     private List<Dictionary<string, int>> historyStack;

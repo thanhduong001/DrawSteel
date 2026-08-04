@@ -1,7 +1,9 @@
 ﻿using System;
 using System.Data;
+using System.Data.Common;
 using System.Diagnostics;
 using System.Runtime.InteropServices.Marshalling;
+using ;
 
 namespace CharacterGUI
 {
@@ -307,7 +309,7 @@ namespace CharacterGUI
 
             if (File.Exists("Resources/"+filename))
             {
-                backup = List<string>(File.ReadAllLines("Resources/"+filename));
+                backup = new List<string>(File.ReadAllLines("Resources/"+filename));
             }
             else
             {
@@ -335,6 +337,7 @@ namespace CharacterGUI
             aa.StartCombat();
             aa.AddProperty("mano\tdummyname\tdummytext\tdummytag");
             aa.SaveChanges();
+            var bb = new DictManager();
         }
 
     }
