@@ -3,7 +3,7 @@ using System.Data;
 using System.Data.Common;
 using System.Diagnostics;
 using System.Runtime.InteropServices.Marshalling;
-using ;
+using DictManager.DictManager;
 
 namespace CharacterGUI
 {
