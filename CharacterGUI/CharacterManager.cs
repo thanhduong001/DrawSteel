@@ -78,10 +78,10 @@ namespace CharacterGUI
             triggerOnMisc = new List<(string, string, string)>();
 
             // import filename
-            if (File.Exists("Resources/"+filename))
+            if (File.Exists("CharacterGUI/Resources/"+filename))
             {
                 LogOutput(gVerbosity, 0, "File exists");
-                foreach (var line in File.ReadLines("Resources/"+filename))
+                foreach (var line in File.ReadLines("CharacterGUI/Resources/"+filename))
                 {
                     AddProperty(line);
                 }
@@ -305,17 +305,17 @@ namespace CharacterGUI
 
             LogOutput(gVerbosity, 1, nl + nl + string.Join(nl,stashWrite.ToArray()) + nl);
 
-            if (File.Exists("Resources/"+filename))
+            if (File.Exists("CharacterGUI/Resources/"+filename))
             {
-                backup = List<string>(File.ReadAllLines("Resources/"+filename));
+                backup = new List<string>(File.ReadAllLines("Resources/"+filename));
             }
             else
             {
                 backup = stashWrite;
             }
 
-            File.WriteAllLines("Resources/"+filename+".bak", backup);
-            File.WriteAllLines("Resources/"+filename, stashWrite);
+            File.WriteAllLines("CharacterGUI/Resources/"+filename+".bak", backup.ToArray());
+            File.WriteAllLines("CharacterGUI/Resources/"+filename, stashWrite.ToArray());
 
             LogOutput(gVerbosity, 0, "Stashed changes");
         }

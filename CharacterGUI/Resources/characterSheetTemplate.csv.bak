@@ -23,5 +23,5 @@ cond	weakened	False	.
 cond	grabbed	False	.
 cond	restrained	False	.
 cond	taunted	False	.
-main	dummyname	dummytext	dummytag
-main	dummyname	dummytext	dummytag
+mano	dummyname	dummytext	dummytag
+mano	dummyname	dummytext	dummytag
