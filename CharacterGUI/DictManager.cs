@@ -74,5 +74,6 @@ public class DictManager
         bb = aa.Val(true);
         aa.Redo();
         bb = aa.Val(true);
+        Console.WriteLine("done");
     }
 }
