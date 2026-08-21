@@ -1,5 +1,6 @@
 using System.Runtime.InteropServices;
 
+namespace CharacterGUI {
 public class DictManager
 {
     private List<Dictionary<string, int>> historyStack;
@@ -76,4 +77,5 @@ public class DictManager
         bb = aa.Val(true);
         Console.WriteLine("done");
     }
+}
 }

@@ -2,6 +2,7 @@
 using System.Data;
 using System.Diagnostics;
 using System.Runtime.InteropServices.Marshalling;
+// using CharacterGUI.History.DictManager;
 
 namespace CharacterGUI
 {
@@ -11,7 +12,7 @@ namespace CharacterGUI
         int logNumber;
         string filename;
 
-        
+        DictManager dictManager;
         Dictionary<string, int> statBlock;
         Dictionary<string, bool> conditionBlock;
 
@@ -77,6 +78,8 @@ namespace CharacterGUI
             triggerOnMove = new List<(string, string, string)>();
             triggerOnMisc = new List<(string, string, string)>();
 
+            dictManager = new DictManager();
+            
             // import filename
             if (File.Exists("CharacterGUI/Resources/"+filename))
             {
@@ -307,7 +310,7 @@ namespace CharacterGUI
 
             if (File.Exists("CharacterGUI/Resources/"+filename))
             {
-                backup = new List<string>(File.ReadAllLines("Resources/"+filename));
+                backup = new List<string>(File.ReadAllLines("CharacterGUI/Resources/"+filename));
             }
             else
             {
@@ -327,6 +330,7 @@ namespace CharacterGUI
                 Console.WriteLine(logNumber.ToString() + "\t" + outputLine);
                 logNumber += 1;
             }
+            var bb= new DictManager();
         }
 
         public static void Main()
@@ -335,6 +339,7 @@ namespace CharacterGUI
             aa.StartCombat();
             aa.AddProperty("mano\tdummyname\tdummytext\tdummytag");
             aa.SaveChanges();
+
         }
 
     }
